@@ -1,0 +1,118 @@
+𝐂𝐚𝐬𝐞 𝐒𝐭𝐮𝐝𝐲: 𝐑𝐞𝐭𝐚𝐢𝐥 𝐒𝐚𝐥𝐞𝐬 𝐏𝐞𝐫𝐟𝐨𝐫𝐦𝐚𝐧𝐜𝐞 & 𝐂𝐮𝐬𝐭𝐨𝐦𝐞𝐫 𝐁𝐞𝐡𝐚𝐯𝐢𝐨𝐫 𝐀𝐧𝐚𝐥𝐲𝐬𝐢𝐬
+
+📌 𝐁𝐮𝐬𝐢𝐧𝐞𝐬𝐬 𝐏𝐫𝐨𝐛𝐥𝐞𝐦:
+A retail company wants to:
+* Increase revenue 💰
+* Improve customer retention 👥
+* Optimize promotions 🎯
+* Identify top-performing products & cities 📊
+They provided transaction-level data and asked for insights.
+
+🎯 𝐎𝐛𝐣𝐞𝐜𝐭𝐢𝐯𝐞:
+As a Data Analyst, your goal is to:
+* Analyze sales trends
+* Understand customer behavior
+* Evaluate promotion effectiveness
+* Provide actionable business recommendations
+
+📂 𝐃𝐚𝐭𝐚𝐬𝐞𝐭 𝐎𝐯𝐞𝐫𝐯𝐢𝐞𝐰:
+Columns used:
+* Transaction ID, Date
+* Customer Name
+* Product, Total Items, Total Cost
+* Payment Method
+* City, Store Type
+* Discount Applied, Promotion
+* Customer Category, Season
+
+🔍 𝐊𝐞𝐲 𝐁𝐮𝐬𝐢𝐧𝐞𝐬𝐬 𝐐𝐮𝐞𝐬𝐭𝐢𝐨𝐧𝐬 & 𝐀𝐧𝐚𝐥𝐲𝐬𝐢𝐬
+1️⃣ What is the total revenue and sales trend over time?
+SQL Concept: Aggregation + Time analysis
+👉 Insight:
+* Identify growth/decline patterns
+* Detect seasonal spikes
+📊 Business Value:
+* Helps in forecasting sales
+
+2️⃣ Which cities generate the most revenue?
+SQL Concept: GROUP BY
+👉 Insight:
+* Top-performing cities
+📊 Business Value:
+* Focus expansion & marketing in high-performing cities
+
+3️⃣ Which products are top-selling?
+SQL Concept: SUM + ORDER BY
+👉 Insight:
+* High-demand products
+📊 Business Value:
+* Optimize inventory
+* Promote best sellers
+
+4️⃣ Who are the top customers (high spenders)?
+SQL Concept: Aggregation + Ranking
+👉 Insight:
+* VIP customers
+📊 Business Value:
+* Target with loyalty programs
+
+5️⃣ Do promotions actually increase revenue?
+SQL Concept: CASE / GROUP BY
+👉 Insight:
+* Compare revenue with vs without promotion
+📊 Business Value:
+* Optimize marketing spend
+
+6️⃣ Are discounts driving more sales?
+👉 Insight:
+* Whether discounted transactions generate more revenue
+📊 Business Value:
+* Avoid unnecessary discount loss
+
+7️⃣ Customer retention analysis (repeat vs new customers)
+👉 Insight:
+* Repeat purchase behavior
+📊 Business Value:
+* Improve retention strategies
+
+8️⃣ Seasonal sales analysis
+👉 Insight:
+* Which season performs best
+📊 Business Value:
+* Plan campaigns (e.g., festive sales)
+
+9️⃣ Which store type performs best?
+👉 Insight:
+* Online vs offline performance
+📊 Business Value:
+* Resource allocation
+
+🔟 What is the average order value (AOV)?
+👉 Insight:
+* Customer spending behavior
+
+
+💡 Business Recommendations
+🚀 1. Focus on High-Value Customers
+* Launch loyalty programs
+* Personalized offers
+
+🎯 2. Optimize Promotions
+* Run promotions only in high-conversion segments
+* Avoid blanket discounts
+
+📦 3. Inventory Planning
+* Stock more of top-selling products
+* Reduce low-demand inventory
+
+🌍 4. Expand in Top Cities
+* Invest more in high-revenue regions
+
+📈 5. Increase Average Order Value
+* Bundle products
+* Cross-sell items
+🛠 Tools & Skills Used
+* SQL (Joins, Aggregations, Window Functions)
+* Data Cleaning
+
+𝐃𝐚𝐭𝐚𝐬𝐞𝐭s 𝐋𝐢𝐧𝐤: https://drive.google.com/file/d/1cNdpFX8ts2X2nrAsR_m32QNps3f7mtca/view?usp=sharing
